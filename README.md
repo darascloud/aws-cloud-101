@@ -1,7 +1,7 @@
 ## AWS Educate: Intro to Cloud 101
 These are my study notes I have taken while going through the course!
 </DETAILS>
-<SUMMARY><B> Module 1: Getting Started</B>b></SUMMARY>
+<SUMMARY><B> Module 1: Getting Started</B><SUMMARY></SUMMARY>
 <br>
 **My Personal Introduction:**
 <br>
